@@ -341,7 +341,7 @@ Each link is a dedicated page with direct answers from named founders, QAPage JS
 - [Ep 7: Robert Huynh, Nook / Reforge](https://foundersinmotion.tech/episodes/7-robert-huynh/): Robert Huynh got Nook, his blue collar job marketplace in Vietnam, to 50,000 users and a $20 million valuation — then had to walk away. This is the story of how it started and how it fell apart.
 - [Ep 6: Ben Wood, WipWrk](https://foundersinmotion.tech/episodes/6-ben-wood/): A designer turned founder, Ben Wood takes tents and backpacks that are past their use-by date and turns them into brand new products — keeping high-performance textiles that are nigh on impossible to recycle out of the landfill.
 - [Ep 5: Nhi Nguyen, MaiMoney](https://foundersinmotion.tech/episodes/5-nhi-nguyen/): Nhi grew up in Vietnam, studied finance in Australia, and was shocked that one country builds your wealth automatically while the other leaves you guessing — so she built MaiMoney to bring institutional-quality investing to everyday Vietnamese investors.
-- [Ep 4: Kiki and Elan, Sourmilk](https://foundersinmotion.tech/episodes/4-kiki-and-elan/): Kiki and Elan, Sourmilk
+- [Ep 4: Kiki and Elan, Sourmilk](https://foundersinmotion.tech/episodes/4-kiki-and-elan/): Kiki and Elan quit their corporate jobs to start Sourmilk, a probiotic yogurt company — and grew to ten K followers and a cult following by building the brand in public. Their bet: people still care about protein, but now they're caring a lot more about gut health.
 - [Ep 3: Nate Spiteri, Shopfront](https://foundersinmotion.tech/episodes/3-nate-spiteri/): Nate Spiteri raised 800 K for Shopfront in December — the month every investor told him a round could never close. To get there, he reached out to almost 1000 investors and treated fundraising like a sales pipeline.
 - [Ep 2: Selina Li, gymii.ai](https://foundersinmotion.tech/episodes/2-selina-li/): Selina Li built the MVP of gymii.ai in two months with no prior full stack experience, then chose to bootstrap rather than chase VCs while building a nutrition-tracking app that's social on purpose.
 - [Ep 1: Abby Huang, Dime](https://foundersinmotion.tech/episodes/1-abby-huang/): Abby Huang built Dime into a marketing platform that connects brands and Gen Z consumers through student ambassadors — after first building a bad product nobody wanted and learning that you can't out market a bad product.
@@ -400,4 +400,4 @@ Thea Ngo — early-stage investor. Site: https://foundersinmotion.tech. LinkedIn
 - Every /questions/ page carries QAPage JSON-LD; every /topics/ page carries WebPage + ItemList + FAQPage JSON-LD.
 - Homepage has FAQPage JSON-LD with founder questions and answers drawn from across the archive.
 
-Generated: 2026-12-18T17:22:08.217Z
+Generated: 2026-12-18T21:34:01.341Z
